@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Diagrama ADKAR en Mercaluz Conecta</title>
+<style>
+:root{
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  --bg:#ffffff; --text:#1b3148; --muted:#4a5a6a;
+  --box:#edf5f4; --box-line:#b6d7d3; --teal:#076966;
+  --dec:#fff1db; --dec-line:#a0702a; --warn:#8a5a14; --arrow:#4a5a6a;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#10181f; --text:#e6eef5; --muted:#a8b6c4;
+    --box:#17302f; --box-line:#2f6764; --teal:#5fd0c9;
+    --dec:#3a2d16; --dec-line:#d9a24f; --warn:#e8b869; --arrow:#a8b6c4;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#10181f; --text:#e6eef5; --muted:#a8b6c4;
+  --box:#17302f; --box-line:#2f6764; --teal:#5fd0c9;
+  --dec:#3a2d16; --dec-line:#d9a24f; --warn:#e8b869; --arrow:#a8b6c4;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.5}
+main{max-width:760px;margin:0 auto;padding:24px 16px 40px}
+h1{font-size:1.5rem;margin:0 0 4px}
+.sub{color:var(--muted);margin:0 0 16px}
+figure{margin:0}
+figcaption{color:var(--muted);font-size:.9rem;margin-top:12px}
+svg{width:100%;height:auto;display:block}
+.box{fill:var(--box);stroke:var(--box-line);stroke-width:1.5}
+.dec{fill:var(--dec);stroke:var(--dec-line);stroke-width:1.5}
+.t1{fill:var(--teal);font-weight:700;font-size:21px}
+.t2{fill:var(--text);font-size:15px}
+.td{fill:var(--text);font-weight:700;font-size:15px}
+.ln{stroke:var(--arrow);stroke-width:2.5;fill:none}
+.lt{stroke:var(--teal);stroke-width:2.5;fill:none}
+.lw{stroke:var(--warn);stroke-width:2.5;fill:none}
+.lbl{fill:var(--teal);font-weight:700;font-size:15px}
+.lbw{fill:var(--warn);font-weight:700;font-size:14px}
+.note{fill:var(--box);stroke:none}
+</style>
+</head>
+<body>
+<main>
+<h1>ADKAR en Mercaluz Conecta</h1>
+<p class="sub">Diagrama de flujo de procesos del piloto de adopción</p>
+<figure>
+<svg viewBox="0 0 720 830" role="img" aria-label="Flujo ADKAR: Conciencia, Deseo, Conocimiento, Habilidad, decisión sobre los criterios del piloto y Reforzamiento">
+<defs>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--arrow)"/></marker>
+<marker id="at" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--teal)"/></marker>
+<marker id="aw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--warn)"/></marker>
+</defs>
+<rect class="box" x="70" y="10" width="540" height="78" rx="12"/>
+<text class="t1" x="92" y="43">A · Conciencia</text>
+<text class="t2" x="92" y="69">Explicar el nuevo flujo de venta y atención de pedidos</text>
+<rect class="box" x="70" y="118" width="540" height="78" rx="12"/>
+<text class="t1" x="92" y="151">D · Deseo</text>
+<text class="t2" x="92" y="177">Escuchar objeciones e incorporar a vendedores al piloto</text>
+<rect class="box" x="70" y="226" width="540" height="78" rx="12"/>
+<text class="t1" x="92" y="259">K · Conocimiento</text>
+<text class="t2" x="92" y="285">Practicar catálogo, pagos y envíos en un entorno de prueba</text>
+<rect class="box" x="70" y="334" width="540" height="78" rx="12"/>
+<text class="t1" x="92" y="367">A · Habilidad</text>
+<text class="t2" x="92" y="393">Completar un pedido de punta a punta en el piloto</text>
+<polygon class="dec" points="340,452 510,520 340,588 170,520"/>
+<text class="td" x="340" y="515" text-anchor="middle">¿El piloto cumple</text>
+<text class="td" x="340" y="535" text-anchor="middle">los criterios?</text>
+<rect class="box" x="70" y="640" width="540" height="78" rx="12"/>
+<text class="t1" x="92" y="673">R · Reforzamiento</text>
+<text class="t2" x="92" y="699">Medir adopción, reconocer avances y actualizar las guías</text>
+<rect class="note" x="70" y="742" width="540" height="40" rx="10"/>
+<text class="t2" x="340" y="767" text-anchor="middle" style="fill:var(--teal)">Si baja la adopción, diagnosticar y retomar el paso pertinente.</text>
+<path class="ln" d="M340 88V116" marker-end="url(#ag)"/>
+<path class="ln" d="M340 196V224" marker-end="url(#ag)"/>
+<path class="ln" d="M340 304V332" marker-end="url(#ag)"/>
+<path class="ln" d="M340 412V450" marker-end="url(#ag)"/>
+<path class="lt" d="M340 588V638" marker-end="url(#at)"/>
+<text class="lbl" x="354" y="620">Sí</text>
+<path class="lw" d="M510 520H660V373H612" marker-end="url(#aw)"/>
+<text class="lbw" x="600" y="552" text-anchor="middle">No, corregir la barrera</text>
+<text class="lbw" x="600" y="570" text-anchor="middle" style="font-weight:400">y repetir la prueba</text>
+<path class="lt" d="M70 679H34V49H68" marker-end="url(#at)"/>
+</svg>
+<figcaption><strong>Figura 1.</strong> Aplicación del modelo ADKAR al piloto de Mercaluz Conecta. <em>Nota.</em> Elaboración propia con base en Prosci (s. f.).</figcaption>
+</figure>
+</main>
+</body>
+</html>
